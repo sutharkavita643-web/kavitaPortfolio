@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavita Suthar | Frontend Developer</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide-react@latest/dist/umd/lucide-react.js"></script>
+    
+    <!-- Custom Styles and Tailwind Configuration -->
+    <style>
+        /* Define custom theme colors and apply Poppins font */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(192, 132, 252, 0.4), 0 0 20px rgba(192, 132, 252, 0.3);
+        }
+    </style>
+    <script>
+        // Custom Tailwind theme configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#c084fc', // A vibrant violet
+                        'primary-focus': '#a855f7',
+                        'background': '#111827', // Cool dark gray
+                        'surface': '#1f2937', // Slightly lighter gray for cards
+                        'text-main': '#f9fafb',
+                        'text-secondary': '#9ca3af',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-text-main antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-primary">K.S.</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-text-secondary hover:text-primary transition duration-300">About</a>
+                <a href="#skills" class="text-text-secondary hover:text-primary transition duration-300">Skills</a>
+                <a href="#projects" class="text-text-secondary hover:text-primary transition duration-300">Projects</a>
+                <a href="#contact" class="text-text-secondary hover:text-primary transition duration-300">Contact</a>
+            </nav>
+            <a href="mailto:kavita@example.com" class="hidden md:inline-block px-4 py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-white transition duration-300">
+                Hire Me
+            </a>
+            <!-- Mobile Menu Button can be added here if needed -->
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-24">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex flex-col-reverse md:flex-row items-center justify-center text-center md:text-left">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+                    <span class="text-text-secondary">I'm Kavita Suthar,</span><br> a <span class="text-primary text-glow">Frontend Developer.</span>
+                </h1>
+                <p class="text-lg text-text-secondary max-w-xl mx-auto md:mx-0 mb-8">
+                    Creative and detail-oriented developer passionate about crafting elegant, user-friendly, and mobile-first websites with a keen eye for design and performance.
+                </p>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#projects" class="bg-primary text-white font-bold py-3 px-6 rounded-full hover:bg-primary-focus transition duration-300 transform hover:scale-105">View My Work</a>
+                    <a href="#contact" class="border-2 border-text-secondary text-text-secondary font-bold py-3 px-6 rounded-full hover:bg-text-secondary hover:text-background transition duration-300">Get In Touch</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center p-8">
+                <!-- IMPORTANT: Replace this with your actual photo -->
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-surface relative overflow-hidden ring-4 ring-primary/50">
+                     <img src="assets/profile-photo.jpg" alt="Kavita Suthar" class="absolute h-full w-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/400x400/1f2937/c084fc?text=Kavita\\nSuthar';">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24">
+            <h2 class="text-4xl font-bold text-center mb-12">About Me</h2>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-text-secondary text-lg leading-relaxed">
+                     <p class="mb-4">
+                        Hello! I'm Kavita, a frontend developer based in Udaipur, Rajasthan. My journey into web development began with a strong passion for creativity and problem-solving, which I now channel into building beautiful and intuitive web experiences.
+                    </p>
+                    <p class="mb-4">
+                        I hold a Bachelor of Arts from Rajasthan University and have also completed my BSTC. This diverse background has equipped me with strong communication skills and a disciplined approach to learning, which I apply daily in my technical work.
+                    </p>
+                    <p>
+                        I love the process of turning a design concept into a fully functional, responsive website. I'm always eager to learn new technologies and improve my craft.
+                    </p>
+                </div>
+                <div class="bg-surface rounded-xl p-8 space-y-4">
+                    <h3 class="text-2xl font-bold text-primary mb-4">Education & Credentials</h3>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-primary mt-1">🎓</div>
+                        <div>
+                            <h4 class="font-semibold text-text-main">Bachelor of Arts</h4>
+                            <p class="text-text-secondary">Rajasthan University</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                         <div class="text-primary mt-1">📜</div>
+                        <div>
+                            <h4 class="font-semibold text-text-main">BSTC Completed</h4>
+                            <p class="text-text-secondary">Preparing for Government Exams</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24">
+            <h2 class="text-4xl font-bold text-center mb-12">My Technical Skills</h2>
+            <div class="max-w-5xl mx-auto flex flex-wrap justify-center gap-4">
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript (ES6+)</span>
+                <span class="skill-badge">React.js</span>
+                <span class="skill-badge">Tailwind CSS</span>
+                <span class="skill-badge">Bootstrap</span>
+                <span class="skill-badge">Git & GitHub</span>
+                <span class="skill-badge">Responsive Design</span>
+                <span class="skill-badge">Web Accessibility</span>
+                <span class="skill-badge">UI/UX Principles</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24">
+            <h2 class="text-4xl font-bold text-center mb-12">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <h3 class="text-xl font-bold mb-2 text-primary">Personal Portfolio Website</h3>
+                    <p class="text-text-secondary mb-4 flex-grow">A responsive personal portfolio built from scratch to showcase my skills and projects, focusing on a clean UI and smooth user experience.</p>
+                    <div class="mb-4 flex flex-wrap gap-2">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <h3 class="text-xl font-bold mb-2 text-primary">To-Do App</h3>
+                    <p class="text-text-secondary mb-4 flex-grow">A clean and functional task manager application that saves tasks to the browser's local storage, featuring a minimalist design.</p>
+                    <div class="mb-4 flex flex-wrap gap-2">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Local Storage</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <h3 class="text-xl font-bold mb-2 text-primary">Animated Landing Page</h3>
+                    <p class="text-text-secondary mb-4 flex-grow">A modern and fully responsive landing page featuring smooth CSS animations and transitions with a strong focus on UI/UX principles.</p>
+                    <div class="mb-4 flex flex-wrap gap-2">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Responsive Design</span>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="project-link">Live Demo</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 text-center">
+            <h2 class="text-4xl font-bold mb-4">Let's Connect</h2>
+            <p class="max-w-2xl mx-auto text-lg text-text-secondary mb-8">
+                I'm currently seeking new opportunities and am open to collaboration. If you have a project in mind or just want to say hello, feel free to reach out!
+            </p>
+            <a href="mailto:kavita@example.com" class="bg-primary text-white font-bold py-4 px-8 rounded-full hover:bg-primary-focus transition duration-300 transform hover:scale-105 inline-block">
+                Say Hello 👋
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-surface mt-16">
+        <div class="container mx-auto px-6 py-8 text-center text-text-secondary">
+             <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://github.com" target="_blank" class="hover:text-primary transition-colors">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" class="hover:text-primary transition-colors">LinkedIn</a>
+                <a href="https://kavita.dev" target="_blank" class="hover:text-primary transition-colors">Website</a>
+            </div>
+            <p>&copy; 2025 Kavita Suthar. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Helper Styles -->
+    <style>
+        .skill-badge {
+            @apply bg-surface text-text-secondary py-2 px-5 rounded-lg font-medium transition duration-300 hover:bg-primary hover:text-white cursor-pointer;
+        }
+        .project-card {
+            @apply bg-surface p-6 rounded-xl border border-transparent hover:border-primary transition-all duration-300 flex flex-col;
+        }
+        .tech-tag {
+            @apply bg-primary/20 text-primary text-xs font-semibold px-2.5 py-1 rounded-full;
+        }
+        .project-link {
+            @apply text-sm font-semibold text-text-secondary hover:text-primary transition duration-300;
+        }
+    </style>
+
+</body>
+</html>
